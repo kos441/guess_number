@@ -11,3 +11,4 @@ while True:
         print('Выше число меньше...')
     elif user_num > rand_num:
         print('Ваше число больше...')
+
